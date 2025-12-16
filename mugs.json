@@ -1,0 +1,67 @@
+[
+    { 
+        "id": "000",
+        "name": "Classic Blue", 
+        "description": "A timeless design", 
+        "thumbnail": "https://placehold.co/400x400?text=Classic+Blue",
+        "images": [
+            "https://placehold.co/600x400?text=Classic+Blue+1",
+            "https://placehold.co/600x400?text=Classic+Blue+2",
+            "https://placehold.co/600x400?text=Classic+Blue+3"
+        ]
+    },
+    { 
+        "id": "001",
+        "name": "Giant Red", 
+        "description": "For those Monday mornings", 
+        "thumbnail": "https://placehold.co/400x400?text=Giant+Red",
+        "images": [
+            "https://placehold.co/600x400?text=Giant+Red+1",
+            "https://placehold.co/600x400?text=Giant+Red+2"
+        ]
+    },
+    { 
+        "id": "002",
+        "name": "Cat Design", 
+        "description": "Has a cute cat on it", 
+        "thumbnail": "https://placehold.co/400x400?text=Cat+Design",
+        "images": [
+            "https://placehold.co/600x400?text=Cat+Design+1",
+            "https://placehold.co/600x400?text=Cat+Design+2",
+            "https://placehold.co/600x400?text=Cat+Design+3",
+            "https://placehold.co/600x400?text=Cat+Design+4"
+        ]
+    },
+    { 
+        "id": "003",
+        "name": "Travel Mug", 
+        "description": "Goes everywhere", 
+        "thumbnail": "https://placehold.co/400x400?text=Travel+Mug",
+        "images": [
+            "https://placehold.co/600x400?text=Travel+Mug+1",
+            "https://placehold.co/600x400?text=Travel+Mug+2",
+            "https://placehold.co/600x400?text=Travel+Mug+3"
+        ]
+    },
+    { 
+        "id": "004",
+        "name": "Ceramic White", 
+        "description": "Simple and elegant", 
+        "thumbnail": "https://placehold.co/400x400?text=Ceramic+White",
+        "images": [
+            "https://placehold.co/600x400?text=Ceramic+White+1",
+            "https://placehold.co/600x400?text=Ceramic+White+2"
+        ]
+    },
+    { 
+        "id": "005",
+        "name": "Topology Special", 
+        "description": "Non-orientable handle", 
+        "thumbnail": "https://placehold.co/400x400?text=Topology+Special",
+        "images": [
+            "https://placehold.co/600x400?text=Topology+Special+1",
+            "https://placehold.co/600x400?text=Topology+Special+2",
+            "https://placehold.co/600x400?text=Topology+Special+3"
+        ]
+    }
+]
