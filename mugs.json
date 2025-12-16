@@ -1,67 +1,36 @@
 [
     { 
-        "id": "000",
-        "name": "Classic Blue", 
-        "description": "A timeless design", 
-        "thumbnail": "https://placehold.co/400x400?text=Classic+Blue",
-        "images": [
-            "https://placehold.co/600x400?text=Classic+Blue+1",
-            "https://placehold.co/600x400?text=Classic+Blue+2",
-            "https://placehold.co/600x400?text=Classic+Blue+3"
-        ]
-    },
-    { 
         "id": "001",
-        "name": "Giant Red", 
-        "description": "For those Monday mornings", 
-        "thumbnail": "https://placehold.co/400x400?text=Giant+Red",
+        "name": "Hexagon#1", 
+        "description": "26/11/2025", 
+        "thumbnail": "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887778/001-2_tzslpb.jpg",
         "images": [
-            "https://placehold.co/600x400?text=Giant+Red+1",
-            "https://placehold.co/600x400?text=Giant+Red+2"
-        ]
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887778/001-2_tzslpb.jpg",
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887778/001-1_c2ip0x.jpg",
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887779/001-3_kqxuds.jpg"
+        ],
+        "place": "Mr DIY DMD"
     },
     { 
         "id": "002",
-        "name": "Cat Design", 
-        "description": "Has a cute cat on it", 
-        "thumbnail": "https://placehold.co/400x400?text=Cat+Design",
+        "name": "Purple", 
+        "description": "09/12/2025", 
+        "thumbnail": "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887779/002-1_oo8wwa.jpg",
         "images": [
-            "https://placehold.co/600x400?text=Cat+Design+1",
-            "https://placehold.co/600x400?text=Cat+Design+2",
-            "https://placehold.co/600x400?text=Cat+Design+3",
-            "https://placehold.co/600x400?text=Cat+Design+4"
-        ]
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887779/002-1_oo8wwa.jpg",
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887779/002-2_ewhb2w.jpg"
+        ],
+        "place": "Best Buy ZamZam"
     },
     { 
         "id": "003",
-        "name": "Travel Mug", 
-        "description": "Goes everywhere", 
-        "thumbnail": "https://placehold.co/400x400?text=Travel+Mug",
+        "name": "Topologically the same", 
+        "description": "11/12/2025", 
+        "thumbnail": "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887779/003-2_tmvpnt.jpg",
         "images": [
-            "https://placehold.co/600x400?text=Travel+Mug+1",
-            "https://placehold.co/600x400?text=Travel+Mug+2",
-            "https://placehold.co/600x400?text=Travel+Mug+3"
-        ]
-    },
-    { 
-        "id": "004",
-        "name": "Ceramic White", 
-        "description": "Simple and elegant", 
-        "thumbnail": "https://placehold.co/400x400?text=Ceramic+White",
-        "images": [
-            "https://placehold.co/600x400?text=Ceramic+White+1",
-            "https://placehold.co/600x400?text=Ceramic+White+2"
-        ]
-    },
-    { 
-        "id": "005",
-        "name": "Topology Special", 
-        "description": "Non-orientable handle", 
-        "thumbnail": "https://placehold.co/400x400?text=Topology+Special",
-        "images": [
-            "https://placehold.co/600x400?text=Topology+Special+1",
-            "https://placehold.co/600x400?text=Topology+Special+2",
-            "https://placehold.co/600x400?text=Topology+Special+3"
-        ]
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887779/003-2_tmvpnt.jpg",
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887780/003-1_bmcmxv.jpg"
+        ],
+        "place": "Shwapno Central Hospital DMD"
     }
 ]
