@@ -32,5 +32,26 @@
             "https://res.cloudinary.com/diqqfwdo4/image/upload/v1765887780/003-1_bmcmxv.jpg"
         ],
         "place": "Shwapno Central Hospital DMD"
+    },
+    { 
+        "id": "004",
+        "name": "Triplets from Hungary", 
+        "description": "Collected from Sára Andor on 18/12/2025", 
+        "thumbnail": "https://res.cloudinary.com/diqqfwdo4/image/upload/v1766263056/Sara_Andor_Triplet_Mug_m4r0h6.jpg",
+        "images": [
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1766263056/Sara_Andor_Triplet_Mug_m4r0h6.jpg"
+        ],
+        "place": "Sára Andor, Hungary"
+    },
+    { 
+        "id": "005",
+        "name": "Architecture on a mug", 
+        "description": "21/12/2025", 
+        "thumbnail": "https://res.cloudinary.com/diqqfwdo4/image/upload/v1766263197/GoldenBlackMug2_yh5gxc.jpg",
+        "images": [
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1766263197/GoldenBlackMug2_yh5gxc.jpg",
+            "https://res.cloudinary.com/diqqfwdo4/image/upload/v1766263196/GoldenBlackMug1_ncnbf5.jpg"
+        ],
+        "place": "Sami Rahman"
     }
 ]
